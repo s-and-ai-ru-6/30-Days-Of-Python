@@ -457,3 +457,12 @@ distance = 8 -(-12) # 20
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 17](../17_Day_Exception_handling/17_exception_handling.md) | [Day 19>>](../19_Day_File_handling/19_file_handling.md)
+
+---
+
+## Added Activity: Regular-Expression Groups — Executable Lesson Example (`R27-T057`)
+
+* **Lab Directory:** [applied-labs/r27-t057](./applied-labs/r27-t057/README.md)
+* **Script:** [example.py](./applied-labs/r27-t057/example.py)
+* **Inputs:** Three sample strings containing `"2024-02-29"`, `"2023-02-29"`, and no date token.
+* **Expected Result:** Named regex groups extract the `YYYY-MM-DD` token and separate calendar validation accepts `2024-02-29` (`is_valid_date: true`), rejects `2023-02-29` (`is_valid_date: false`), and returns `null` (`None`) when no token is matched.

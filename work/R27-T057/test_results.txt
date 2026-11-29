@@ -1,0 +1,9 @@
+test_accepts_valid_leap_year_date (test_example.TestRegexNamedDateGroups.test_accepts_valid_leap_year_date) ... ok
+test_published_worked_example_is_executable (test_example.TestRegexNamedDateGroups.test_published_worked_example_is_executable) ... ok
+test_rejects_invalid_calendar_date_despite_pattern_match (test_example.TestRegexNamedDateGroups.test_rejects_invalid_calendar_date_despite_pattern_match) ... ok
+test_text_without_token_gives_no_result (test_example.TestRegexNamedDateGroups.test_text_without_token_gives_no_result) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
