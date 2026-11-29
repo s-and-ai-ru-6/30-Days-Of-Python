@@ -1214,3 +1214,12 @@ print(df[df['Ages'] < 120])
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 24](../24_Day_Statistics/24_statistics.md) | [Day 26 >>](../26_Day_Python_web/26_python_web.md)
+
+---
+
+## Added Activity: Small CSV Analysis — Failure-and-Recovery Lab (`R27-T058`)
+
+* **Lab Directory:** [applied-labs/r27-t058](./applied-labs/r27-t058/README.md)
+* **Script:** [example.py](./applied-labs/r27-t058/example.py)
+* **Inputs:** An empty CSV input followed by `"A,2\nB,not_a_number\nA,3\nB,4\n"`.
+* **Expected Result:** Demonstrates `state: "empty"` first, then recovers across subsequent valid lines to report `A(count=2, sum=5)` and `B(count=1, sum=4)` while flagging line `2` in `errors`.
