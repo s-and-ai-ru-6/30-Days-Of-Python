@@ -1,0 +1,8 @@
+test_rejects_unbounded_input_size (test_example.TestEnvironmentReporting.test_rejects_unbounded_input_size) ... ok
+test_required_fields_and_no_secret_leakage (test_example.TestEnvironmentReporting.test_required_fields_and_no_secret_leakage) ... ok
+test_three_bounded_input_sizes_operation_counts (test_example.TestEnvironmentReporting.test_three_bounded_input_sizes_operation_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
