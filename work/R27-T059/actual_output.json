@@ -1,0 +1,26 @@
+[
+  {
+    "step": "initial_item",
+    "order_total": 49.99,
+    "shipping_cost": 10,
+    "grand_total": 59.99
+  },
+  {
+    "step": "add_tiny_item",
+    "order_total": 50.0,
+    "shipping_cost": 5,
+    "grand_total": 55.0
+  },
+  {
+    "step": "add_bundle",
+    "order_total": 99.99,
+    "shipping_cost": 5,
+    "grand_total": 104.99
+  },
+  {
+    "step": "reach_free_shipping",
+    "order_total": 100.0,
+    "shipping_cost": 0,
+    "grand_total": 100.0
+  }
+]

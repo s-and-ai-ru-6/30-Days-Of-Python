@@ -1,0 +1,8 @@
+test_exact_boundary_bands (test_example.TestShippingBandsAndInvariants.test_exact_boundary_bands) ... ok
+test_negative_total_raises_value_error (test_example.TestShippingBandsAndInvariants.test_negative_total_raises_value_error) ... ok
+test_state_and_invariant_across_operation_sequence (test_example.TestShippingBandsAndInvariants.test_state_and_invariant_across_operation_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
