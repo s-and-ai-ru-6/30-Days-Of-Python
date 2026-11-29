@@ -112,3 +112,12 @@ The necessary modules to work with flask are installed. Now, your project direct
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 22](../22_Day_Web_scraping/22_web_scraping.md) | [Day 24 >>](../24_Day_Statistics/24_statistics.md)
+
+---
+
+## Added Activity: Environment Reporting — Input-Scale Experiment (`R27-T056`)
+
+* **Lab Directory:** [applied-labs/r27-t056](./applied-labs/r27-t056/README.md)
+* **Script:** [example.py](./applied-labs/r27-t056/example.py)
+* **Inputs:** Three bounded input sizes `(1, 5, 10)` and filtered environment metadata (`VIRTUAL_ENV`, `CONDA_DEFAULT_ENV` only; unknown variables/credentials excluded).
+* **Expected Result:** Structured JSON containing `executable`, `version`, `system`, and `scale_experiment` with operation counts `[2, 10, 20]` (`total_operations: 32`).
