@@ -285,3 +285,12 @@ Enter number two: 3
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 8](../08_Day_Dictionaries/08_dictionaries.md) | [Day 10 >>](../10_Day_Loops/10_loops.md)
+
+---
+
+## Added Activity: Shipping Bands — State/Invariant Lab (`R27-T059`)
+
+* **Lab Directory:** [applied-labs/r27-t059](./applied-labs/r27-t059/README.md)
+* **Script:** [example.py](./applied-labs/r27-t059/example.py)
+* **Inputs:** Boundary totals `49.99`, `50`, `99.99`, `100`, invalid negative input `-1`, and a 4-step cart progression.
+* **Expected Result:** Returns `49.99 -> 10`, `50 -> 5`, `99.99 -> 5`, `100 -> 0`, raises `ValueError` for `-1`, and preserves monotonic shipping and accounting invariants across all steps.
