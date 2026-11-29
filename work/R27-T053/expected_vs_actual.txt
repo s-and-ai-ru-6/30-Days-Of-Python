@@ -1,0 +1,42 @@
+# r27-t053: expected versus actual results & reference comparison
+
+## case: Standard two-point translation
+input points:      ((1, 2), (3, 4))
+input shift:       (2, -1)
+expected:          ((3, 1), (5, 3))
+actual:            ((3, 1), (5, 3))
+reference:         ((3, 1), (5, 3))
+matches_expected:  True
+matches_reference: True
+input_unchanged:   True
+
+## case: Single point with zero shift
+input points:      ((0, 0),)
+input shift:       (0, 0)
+expected:          ((0, 0),)
+actual:            ((0, 0),)
+reference:         ((0, 0),)
+matches_expected:  True
+matches_reference: True
+input_unchanged:   True
+
+## case: Negative coordinates and positive offset
+input points:      ((-2, 5), (4, -3))
+input shift:       (3, 2)
+expected:          ((1, 7), (7, -1))
+actual:            ((1, 7), (7, -1))
+reference:         ((1, 7), (7, -1))
+matches_expected:  True
+matches_reference: True
+input_unchanged:   True
+
+## case: Empty points tuple
+input points:      ()
+input shift:       (10, -5)
+expected:          ()
+actual:            ()
+reference:         ()
+matches_expected:  True
+matches_reference: True
+input_unchanged:   True
+

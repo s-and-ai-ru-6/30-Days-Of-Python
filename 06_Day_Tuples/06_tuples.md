@@ -223,6 +223,38 @@ del fruits
 
 🌕 You are so brave, you made it to this far. You have just completed day 6 challenges and you are 6 steps a head in to your way to greatness. Now do some exercises for your brain and for your muscle.
 
+## 🧪 Applied Lab: 2D Point Translation (added activity)
+
+This applied lab is a **teaching-extension activity added to Day 6**. It is
+not part of the original numbered exercises and does not define an exercise
+level.
+
+It practices the Day 6 tuples topic (immutability of tuples and creating new
+tuples from coordinate transformations).
+
+Implementation: [applied-labs/r27-t053/example.py](./applied-labs/r27-t053/example.py)
+
+Inputs and expected results:
+
+| points | shift `(dx, dy)` | expected result |
+|---|---|---|
+| `((1, 2), (3, 4))` | `(2, -1)` | `((3, 1), (5, 3))` |
+| `((0, 0),)` | `(0, 0)` | `((0, 0),)` |
+| `((-2, 5), (4, -3))` | `(3, 2)` | `((1, 7), (7, -1))` |
+| `()` | `(10, -5)` | `()` |
+
+Contract: The function takes a tuple of 2D points and a `(dx, dy)` offset,
+returning a new tuple of translated 2D points. Because tuples are immutable,
+the input points tuple and its elements remain completely unchanged. The
+lab includes an independent expected-result table and a simpler reference
+implementation to compare against.
+
+Run the checks:
+
+```sh
+python3 -m unittest discover -s 06_Day_Tuples/applied-labs/r27-t053 -p "test_*.py"
+```
+
 ## 💻 Exercises: Day 6
 
 ### Exercises: Level 1
