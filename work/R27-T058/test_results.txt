@@ -1,0 +1,8 @@
+test_empty_state_then_recovery_in_same_process (test_example.TestCsvFailureAndRecovery.test_empty_state_then_recovery_in_same_process) ... ok
+test_malformed_row_identifies_line_number_and_recovers (test_example.TestCsvFailureAndRecovery.test_malformed_row_identifies_line_number_and_recovers) ... ok
+test_valid_csv_grouping_count_and_sum (test_example.TestCsvFailureAndRecovery.test_valid_csv_grouping_count_and_sum) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

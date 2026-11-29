@@ -1,0 +1,30 @@
+{
+  "step_1_empty_state": {
+    "state": "empty",
+    "categories": {},
+    "errors": []
+  },
+  "step_2_failure_and_recovery": {
+    "state": "recovered_with_errors",
+    "categories": {
+      "A": {
+        "count": 2,
+        "sum": 5
+      },
+      "B": {
+        "count": 1,
+        "sum": 4
+      }
+    },
+    "errors": [
+      {
+        "line": 2,
+        "raw": [
+          "B",
+          "not_a_number"
+        ],
+        "reason": "malformed_amount:not_a_number"
+      }
+    ]
+  }
+}
