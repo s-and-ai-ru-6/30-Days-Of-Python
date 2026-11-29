@@ -1,0 +1,34 @@
+[
+  {
+    "status": 201,
+    "body": {
+      "item": {
+        "id": 1,
+        "name": "notebook"
+      }
+    }
+  },
+  {
+    "status": 200,
+    "body": {
+      "items": [
+        {
+          "id": 1,
+          "name": "notebook"
+        }
+      ]
+    }
+  },
+  {
+    "status": 400,
+    "body": {
+      "error": "malformed_json"
+    }
+  },
+  {
+    "status": 405,
+    "body": {
+      "error": "method_not_allowed"
+    }
+  }
+]

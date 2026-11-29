@@ -160,3 +160,12 @@ The GET, POST, PUT and DELETE are the HTTP request methods which we are going to
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 27](../27_Day_Python_with_mongodb/27_python_with_mongodb.md) | [Day 29 >>](../29_Day_Building_API/29_building_API.md)
+
+---
+
+## Added Activity: HTTP Contract — Regression-Focused Lab (`R27-T060`)
+
+* **Lab Directory:** [applied-labs/r27-t060](./applied-labs/r27-t060/README.md)
+* **Script:** [example.py](./applied-labs/r27-t060/example.py)
+* **Inputs:** `POST /items` with `{"name": "notebook"}`, `GET /items`, `POST /items` with malformed JSON `"{bad-json"`, and `DELETE /items`.
+* **Expected Result:** Returns `201` on valid `POST`, `200` with the stored item on `GET`, `400` on malformed JSON, `405` on unsupported methods, and catches a one-line status mutant in regression testing.
