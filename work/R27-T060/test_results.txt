@@ -1,0 +1,9 @@
+test_malformed_json_returns_400 (test_example.TestItemsHttpContract.test_malformed_json_returns_400) ... ok
+test_post_valid_item_returns_201_and_get_lists_it (test_example.TestItemsHttpContract.test_post_valid_item_returns_201_and_get_lists_it) ... ok
+test_regression_on_decisive_post_status_condition (test_example.TestItemsHttpContract.test_regression_on_decisive_post_status_condition) ... ok
+test_unsupported_method_returns_405 (test_example.TestItemsHttpContract.test_unsupported_method_returns_405) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
