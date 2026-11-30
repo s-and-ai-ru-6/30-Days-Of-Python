@@ -583,6 +583,29 @@ ages = [19, 22, 19, 24, 20, 25, 26, 24, 25, 24]
 1. Divide the countries list into two equal lists if it is even if not one more country for the first half.
 1. ['China', 'Russia', 'USA', 'Finland', 'Sweden', 'Norway', 'Denmark']. Unpack the first three countries and the rest as scandic countries.
 
+### Added Activity / Applied Lab: Ordered Deduplication (R27-T044)
+
+This **Added Activity / Applied Lab** (not one of the numbered exercises above) uses the `in` operator and `append()` to remove duplicates from a list while keeping the first occurrence of each item. The original list is left unchanged and a new list is returned.
+
+**Example Input:**
+
+```py
+numbers = [3, 1, 3, 2, 1]
+result = remove_duplicates(numbers)
+```
+
+**Expected Output:**
+
+```py
+result   # [3, 1, 2]
+numbers  # [3, 1, 3, 2, 1]  (unchanged)
+remove_duplicates([])  # []
+```
+
+**Invariant:** after processing any prefix of the input, the result holds exactly the distinct elements seen so far, in the order they were first seen. A new element is appended once; an element seen before changes nothing.
+
+See the full lab instructions, code, and tests in [Applied Lab: Ordered Deduplication (R27-T044)](./applied-labs/r27-t044/README.md).
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 4](../04_Day_Strings/04_strings.md) | [Day 6 >>](../06_Day_Tuples/06_tuples.md)
