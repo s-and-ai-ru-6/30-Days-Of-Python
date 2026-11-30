@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {"overrides": {"limit": 3}, "expected": {"limit": 3, "reverse": false}},
+    {"overrides": {}, "expected": {"limit": 10, "reverse": false}},
+    {"overrides": {"limt": 3}, "error": "unknown option(s): limt"}
+  ],
+  "recovery": {
+    "requests": [{"limt": 3}, {"limit": 3}, {"colour": "red"}, {"reverse": true}],
+    "log": [
+      ["rejected", "unknown option(s): limt"],
+      ["ok", {"limit": 3, "reverse": false}],
+      ["rejected", "unknown option(s): colour"],
+      ["ok", {"limit": 10, "reverse": true}]
+    ],
+    "final": {"limit": 10, "reverse": true}
+  }
+}
