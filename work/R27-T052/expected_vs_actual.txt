@@ -1,0 +1,17 @@
+# r27-t052: expected versus actual results
+
+## input: [1, None, 3, 5]
+expected: {'count': 3, 'missing_count': 1, 'mean': 3, 'median': 3}
+actual:   {'count': 3, 'missing_count': 1, 'mean': 3.0, 'median': 3.0}
+match:    True
+
+## input: [None, None]
+expected: {'count': 0, 'missing_count': 2, 'mean': None, 'median': None}
+actual:   {'count': 0, 'missing_count': 2, 'mean': None, 'median': None}
+match:    True
+
+## input: []
+expected: {'count': 0, 'missing_count': 0, 'mean': None, 'median': None}
+actual:   {'count': 0, 'missing_count': 0, 'mean': None, 'median': None}
+match:    True
+

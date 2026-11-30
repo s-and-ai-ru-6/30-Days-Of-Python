@@ -1231,6 +1231,38 @@ To summarize, the main differences with python lists are:
 1. An equivalent numpy array occupies much less space than a python list of lists.
 1. numpy arrays support boolean indexing.
 
+## 🧪 Applied Lab: Statistics with Missing Values (added activity)
+
+This applied lab is a **teaching-extension activity added to Day 24**. It is
+not part of the original numbered exercises and does not define an exercise
+level.
+
+It practices the Day 24 statistics topic (mean and median from the
+[Statistics Module](#statistics-module)) on observations that may contain
+missing values marked with `None`.
+
+Implementation: [applied-labs/r27-t052/example.py](./applied-labs/r27-t052/example.py)
+
+Inputs and expected results:
+
+| observations        | count | missing_count | mean | median |
+|---------------------|-------|---------------|------|--------|
+| `[1, None, 3, 5]`   | 3     | 1             | 3    | 3      |
+| `[None, None]`      | 0     | 2             | null | null   |
+| `[]`                | 0     | 0             | null | null   |
+
+Boundary condition: mean and median are defined only when at least one
+numeric observation is present. When there are no numeric observations (all
+values missing, or an empty input) both mean and median are `None` (null).
+`count` and `missing_count` are still reported. Any element that is neither a
+number nor `None` is invalid input and raises a `ValueError`.
+
+Run the checks:
+
+```sh
+python3 -m unittest discover -s 24_Day_Statistics/applied-labs/r27-t052 -p "test_*.py"
+```
+
 ## 💻 Exercises: Day 24
 
 1. Repeat all the examples
