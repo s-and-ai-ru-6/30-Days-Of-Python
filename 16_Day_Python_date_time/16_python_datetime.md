@@ -206,3 +206,13 @@ print("t3 =", t3)
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 15](../15_Day_Python_type_errors/15_python_type_errors.md) | [Day 17 >>](../17_Day_Exception_handling/17_exception_handling.md)
+
+### Added activity: timezone-aware timestamps, input-scale experiment (R27-T049)
+*This is an added applied lab, not an original numbered exercise.*
+
+Parse ISO-8601 timestamps with offsets and compute elapsed seconds in UTC.
+- `2024-01-01T10:00:00+05:30` and `2024-01-01T05:00:00+00:00` differ by 1800 seconds
+- A timestamp without an offset is rejected
+- The same work runs at 10, 100 and 1000 pairs, reporting operation counts instead of timings
+
+See [applied-labs/r27-t049](./applied-labs/r27-t049/README.md).

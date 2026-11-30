@@ -1,0 +1,18 @@
+# R27-T049 evidence
+Tool versions: Python 3.12.3
+Inputs: 2024-01-01T10:00:00+05:30, 2024-01-01T05:00:00+00:00; sizes 10, 100, 1000 pairs
+Expected: 1800 seconds; no-offset timestamp rejected; parses=2n, subtractions=n, total=1800n
+Actual:
+1800.0
+{'pairs': 10, 'total_seconds': 18000.0, 'parses': 20, 'subtractions': 10}
+{'pairs': 100, 'total_seconds': 180000.0, 'parses': 200, 'subtractions': 100}
+{'pairs': 1000, 'total_seconds': 1800000.0, 'parses': 2000, 'subtractions': 1000}
+
+Command: python3 -m unittest discover -s 16_Day_Python_date_time/applied-labs/r27-t049 -p "test_*.py"
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK
+exit code: 0
+broken-version (sign flipped) exit code: 1
