@@ -26,6 +26,7 @@
   - [Creating data using POST](#creating-data-using-post)
   - [Updating using PUT](#updating-using-put)
   - [Deleting a document using Delete](#deleting-a-document-using-delete)
+- [Added activity: installable word-count mini-package](#added-activity-installable-word-count-mini-package)
 - [💻 Exercises: Day 29](#-exercises-day-29)
 
 ## Day 29
@@ -493,6 +494,10 @@ if __name__ == '__main__':
     port = int(os.environ.get("PORT", 5000))
     app.run(debug=True, host='0.0.0.0', port=port)
 ```
+
+## Added activity: installable word-count mini-package
+
+The [installable mini-package lab](applied-labs/r27-t029/README.md) exposes a word-count function and a `word-count` command. For example, the installed command `word-count "a b a"` prints `3` and exits successfully; `word-count --help` displays usage. This is a supplemental activity, separate from the numbered Day 29 exercises.
 
 ## 💻 Exercises: Day 29
 
