@@ -454,6 +454,24 @@ The **__init__**.py exposes specified resources from its modules to be imported 
    3. the total number of languages in the countries API
 4. UCI is one of the most common places to get data sets for data science and machine learning. Read the content of UCL (https://archive.ics.uci.edu/ml/datasets.php). Without additional libraries it will be difficult, so you may try it with BeautifulSoup4
 
+### Added Activity / Applied Lab: Isolated Dependencies (R27-T043)
+
+This **Added Activity / Applied Lab** (not one of the numbered exercises above) packages a small text-statistics function with an explicit dependency declaration and runs it in a clean virtual environment created with `python3 -m venv`, so the import works without relying on globally installed or user-site packages. The function is checked against an independent expected-result table (reference comparison).
+
+**Example Input:**
+
+```py
+text = "one two two"
+```
+
+**Expected Output:**
+
+```py
+{"word_count": 3, "unique_word_count": 2}
+```
+
+See the full lab instructions, code, and tests in [Applied Lab: Isolated Dependencies (R27-T043)](./applied-labs/r27-t043/README.md).
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 19](../19_Day_File_handling/19_file_handling.md) | [Day 21 >>](../21_Day_Classes_and_objects/21_classes_and_objects.md)

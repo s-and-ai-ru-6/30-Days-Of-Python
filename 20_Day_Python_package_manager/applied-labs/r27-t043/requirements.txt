@@ -1,0 +1,3 @@
+# Declared dependencies for Day 20 Applied Lab (R27-T043).
+# None: example.py and test_example.py use only the Python standard library.
+# `pip install -r requirements.txt` therefore installs nothing.
