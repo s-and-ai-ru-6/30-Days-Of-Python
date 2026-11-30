@@ -204,6 +204,32 @@ print(two_power_of_five)  # 32
    ```
 7. Write a lambda function which can solve a slope or y-intercept of linear functions.
 
+### Added Activity: Filtered Comprehension — Input-Scale Experiment
+
+This **Added Activity / Applied Lab** (not one of the numbered exercises above) uses a comprehension with an `if` filter to build a dictionary that maps each even integer to its square, then checks three input sizes (10, 100 and 1,000 integers) and reports how many elements were checked and how many entries were produced. It compares counts, not speed.
+
+**Example Input:**
+
+```py
+numbers = [-2, -1, 0, 1, 2]
+```
+
+**Expected Output:**
+
+```py
+even_squares(numbers)  # {-2: 4, 0: 0, 2: 4}
+even_squares([1, 3, 5])  # {}
+numbers                # [-2, -1, 0, 1, 2]  (unchanged)
+```
+
+Applied lab path: `13_Day_List_comprehension/applied-labs/r27-t039/` — see [Applied Lab: Filtered Comprehension (R27-T039)](./applied-labs/r27-t039/README.md).
+
+Test command:
+
+```sh
+python3 -m unittest discover -s 13_Day_List_comprehension/applied-labs/r27-t039 -p "test_*.py"
+```
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 12](../12_Day_Modules/12_modules.md) | [Day 14>>](../14_Day_Higher_order_functions/14_higher_order_functions.md)
