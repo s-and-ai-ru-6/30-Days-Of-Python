@@ -441,6 +441,10 @@ To run the python file check the image below. You can run the python file either
 
 ![Running python script](./images/running_python_script.png)
 
+### Added activity: Arithmetic report refactor
+
+For inputs `(7, 3)`, the report is `{'sum': 10, 'difference': 4, 'product': 21}`. For `(0, 0)`, all three values are `0`. This added activity captures the working results, then extracts their calculation into one clearly named function without changing the returned report. See the [lab instructions](./applied-labs/r27-t030/README.md).
+
 🌕  You are amazing. You have just completed day 1 challenge and you are on your way to greatness. Now do some exercises for your brain and muscles.
 
 ## 💻 Exercises - Day 1
