@@ -460,6 +460,10 @@ The sum of all numbers is 5050.
    2. Find the ten most spoken languages from the data
    3. Find the 10 most populated countries in the world
 
+### ➕ Added activity (not an original exercise): applied lab R27-T036
+
+[Run-length encoding](./applied-labs/r27-t036/README.md) uses loops to turn repeated symbols into `(symbol, count)` pairs, then refactors the counting into its own function without changing the result. Inputs and expected results: `"aaabbc"` → `[('a', 3), ('b', 2), ('c', 1)]`, `""` → `[]`, `"aaa"` → `[('a', 3)]`. Run the tests with `python3 -m unittest discover -s 10_Day_Loops/applied-labs/r27-t036 -p "test_*.py"`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 9](../09_Day_Conditionals/09_conditionals.md) | [Day 11 >>](../11_Day_Functions/11_functions.md)
