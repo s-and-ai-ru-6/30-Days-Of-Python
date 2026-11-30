@@ -480,6 +480,10 @@ To run the python file check the image below. You can run the python file either
 1. Write an example for different Python data types such as Number(Integer, Float, Complex), String, Boolean, List, Tuple, Set and Dictionary.
 2. Find an [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance#:~:text=In%20mathematics%2C%20the%20Euclidean%20distance,being%20called%20the%20Pythagorean%20distance.) between (2, 3) and (10, 8)
 
+### Added activity: boundary-focused arithmetic report
+
+This is an added activity, separate from the original numbered exercises. Give it the two integer inputs `(7, 3)` to get `{"sum": 10, "difference": 4, "product": 21}`, or `(0, 0)` to get `{"sum": 0, "difference": 0, "product": 0}`. See the [applied lab](./applied-labs/r27-t032/README.md) for the exact input boundary and invalid-input behavior.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [Day 2 >>](./02_Day_Variables_builtin_functions/02_variables_builtin_functions.md)
