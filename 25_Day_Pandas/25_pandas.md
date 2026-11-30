@@ -1214,3 +1214,7 @@ print(df[df['Ages'] < 120])
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 24](../24_Day_Statistics/24_statistics.md) | [Day 26 >>](../26_Day_Python_web/26_python_web.md)
+
+### Added activity: Group a CSV by category (R27-T045)
+Not an original numbered exercise. Input `A,2 / A,3 / B,4` → `A(count=2,sum=5)`, `B(count=1,sum=4)`; malformed amounts are reported by line number.
+See [applied-labs/r27-t045](./applied-labs/r27-t045/README.md).
