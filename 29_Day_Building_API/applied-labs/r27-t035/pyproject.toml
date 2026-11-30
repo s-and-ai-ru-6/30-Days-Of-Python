@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r27-t035-wordcount"
+version = "0.1.0"
+description = "Applied lab R27-T035: word-count function and CLI"
+requires-python = ">=3.8"
+
+[project.scripts]
+wordcount = "example:main"
+
+[tool.setuptools]
+py-modules = ["example"]

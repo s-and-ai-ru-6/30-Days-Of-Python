@@ -498,6 +498,10 @@ if __name__ == '__main__':
 
 1. Implement the above example and develop [this](https://thirtydayofpython-api.herokuapp.com/)
 
+### ➕ Added activity (not an original exercise): applied lab R27-T035
+
+[Installable word-count package](./applied-labs/r27-t035/README.md) packages a word-count function with a `wordcount` command line tool. Input `wordcount a b a` should print `3` and exit with code 0, and `wordcount --help` should work from any directory. Run the tests with `python3 -m unittest discover -s 29_Day_Building_API/applied-labs/r27-t035 -p "test_*.py"`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 28](../28_Day_API/28_API.md) | [Day 30 >>](../30_Day_Conclusions/30_conclusions.md)

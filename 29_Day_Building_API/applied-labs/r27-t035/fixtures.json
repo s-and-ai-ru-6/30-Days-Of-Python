@@ -1,0 +1,7 @@
+[
+  {"input": "a b a", "expected": 3},
+  {"input": "", "expected": 0},
+  {"input": "  hello   world \n", "expected": 2},
+  {"input": "one\ttwo\nthree", "expected": 3},
+  {"input": "naïve café", "expected": 2}
+]
