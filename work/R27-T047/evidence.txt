@@ -1,0 +1,20 @@
+# R27-T047 evidence
+Tool versions: Python 3.12.3
+Inputs: text='one two two'
+Expected: {'words': 3, 'distinct': 2}; declared dependencies: none; import works with python -s -E
+Actual:
+input   : 'one two two'
+step 1  : split on whitespace -> ['one', 'two', 'two']
+step 2  : word count = len(tokens) -> 3
+step 3  : distinct = set(tokens) -> ['one', 'two'] -> 2
+output  : {'words': 3, 'distinct': 2}
+
+Command: python3 -m unittest discover -s 20_Day_Python_package_manager/applied-labs/r27-t047 -p "test_*.py"
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.020s
+
+OK
+exit code: 0
+Clean venv run: OK
+broken-version exit code: 1

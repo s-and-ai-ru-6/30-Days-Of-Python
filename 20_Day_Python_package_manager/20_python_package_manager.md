@@ -457,3 +457,12 @@ The **__init__**.py exposes specified resources from its modules to be imported 
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 19](../19_Day_File_handling/19_file_handling.md) | [Day 21 >>](../21_Day_Classes_and_objects/21_classes_and_objects.md)
+
+### Added activity: isolated dependencies with a text-statistics function (R27-T047)
+*This is an added applied lab, not an original numbered exercise.*
+
+Package a small text-statistics function with an empty declared dependency set and run it in a clean virtual environment.
+- Input `"one two two"` → `{'words': 3, 'distinct': 2}` (3 words, 2 distinct)
+- `import example` succeeds with user-site packages disabled
+
+See [applied-labs/r27-t047](./applied-labs/r27-t047/README.md).
