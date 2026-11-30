@@ -103,6 +103,34 @@ For reference check the [beautifulsoup documentation](https://www.crummy.com/sof
 1. Extract the table in this url (https://archive.ics.uci.edu/ml/datasets.php) and change it to a json file
 2. Scrape the presidents table and store the data as json(https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States). The table is not very structured and the scrapping may take very long time.
 
+### Added Activity: Bounded HTML Extraction — Regression-Focused Lab
+
+This **Added Activity / Applied Lab** (not one of the numbered exercises above, and unrelated to the other exercises in this lesson) parses a local HTML string into title/link records and resolves relative URLs with `urllib.parse.urljoin`, without making any network request. Links without an `href` are skipped. A focused regression test is shown to pass on the correct code and fail on a temporary one-line mutant of that skip condition.
+
+Applied lab path: `22_Day_Web_scraping/applied-labs/r27-t040/`
+
+**Example Input:**
+
+```py
+html = '<a href="/docs">Docs</a><a name="top">No href</a>'
+base_url = "https://example.invalid"
+```
+
+**Expected Output:**
+
+```py
+extract_links(html, base_url)
+# [{'title': 'Docs', 'url': 'https://example.invalid/docs'}]
+```
+
+See the full lab instructions, code, and tests in [Applied Lab: Bounded HTML Extraction (R27-T040)](./applied-labs/r27-t040/README.md).
+
+Test command:
+
+```sh
+python3 -m unittest discover -s 22_Day_Web_scraping/applied-labs/r27-t040 -p "test_*.py"
+```
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 21](../21_Day_Web_scraping/21_class_and_object.md) | [Day 23 >>](../23_Day_Virtual_environment/23_virtual_environment.md)
