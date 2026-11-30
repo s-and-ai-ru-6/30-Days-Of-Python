@@ -31,6 +31,7 @@
   - [💻 Exercises: Day 6](#-exercises-day-6)
     - [Exercises: Level 1](#exercises-level-1)
     - [Exercises: Level 2](#exercises-level-2)
+  - [Added Activity / Applied Lab: Coordinate Tuples (R27-T042)](#added-activity--applied-lab-coordinate-tuples-r27-t042)
 
 # Day 6:
 
@@ -249,6 +250,28 @@ del fruits
   ```py
   nordic_countries = ('Denmark', 'Finland','Iceland', 'Norway', 'Sweden')
   ```
+
+### Added Activity / Applied Lab: Coordinate Tuples (R27-T042)
+
+This **Added Activity / Applied Lab** applies tuple immutability to 2D coordinate geometry. Implement `translate_points(points, dx, dy)` to shift a tuple of `(x, y)` coordinate tuples by `(dx, dy)` and return a brand-new tuple without modifying the original input.
+
+- **Exact Boundary Condition:** Because Python tuples are immutable (`TypeError: 'tuple' object does not support item assignment`), coordinates cannot be updated in place; the function must construct and return a new tuple of new `(x + dx, y + dy)` tuples. An empty tuple `()` is a valid boundary input and returns `()`. Non-tuple containers or elements raise `TypeError`, non-2-element point tuples or non-finite numbers (`NaN`/`inf`) raise `ValueError`, and non-numeric or `bool` coordinates/offsets raise `TypeError`.
+
+**Example Input:**
+
+```py
+points = ((1, 2), (3, 4))
+dx = 2
+dy = -1
+```
+
+**Expected Output:**
+
+```py
+((3, 1), (5, 3))
+```
+
+See the full lab instructions, code, and tests in [Applied Lab: Coordinate Tuples (R27-T042)](./applied-labs/r27-t042/README.md).
 
 
 [<< Day 5](../05_Day_Lists/05_lists.md) | [Day 7 >>](../07_Day_Sets/07_sets.md)
