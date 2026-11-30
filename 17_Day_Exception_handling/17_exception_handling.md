@@ -301,6 +301,10 @@ print(fruits_and_veges)
 
 1. names = ['Finland', 'Sweden', 'Norway','Denmark','Iceland', 'Estonia','Russia']. Unpack the first five countries and store them in a variable nordic_countries, store Estonia and Russia in es, and ru respectively.
 
+### ➕ Added activity (not an original exercise): applied lab R27-T037
+
+[Keyword merging](./applied-labs/r27-t037/README.md) merges default options with `**kwargs` overrides, accepts only an explicit set of allowed keys, and raises `TypeError` for any other key. Inputs and expected results: defaults `{'limit': 10, 'reverse': False}` with `limit=3` → `{'limit': 3, 'reverse': False}`; the typo `limt=3` → `TypeError: unknown option(s): limt`. Run the tests with `python3 -m unittest discover -s 17_Day_Exception_handling/applied-labs/r27-t037 -p "test_*.py"`.
+
 
 🎉 CONGRATULATIONS ! 🎉
 

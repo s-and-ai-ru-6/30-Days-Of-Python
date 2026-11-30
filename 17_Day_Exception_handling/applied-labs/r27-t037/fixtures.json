@@ -1,0 +1,8 @@
+[
+  {"overrides": {"limit": 3}, "expected": {"limit": 3, "reverse": false}},
+  {"overrides": {}, "expected": {"limit": 10, "reverse": false}},
+  {"overrides": {"reverse": true}, "expected": {"limit": 10, "reverse": true}},
+  {"overrides": {"limit": 1, "reverse": true}, "expected": {"limit": 1, "reverse": true}},
+  {"overrides": {"limt": 3}, "error": "unknown option(s): limt"},
+  {"overrides": {"limit": 3, "colour": "red"}, "error": "unknown option(s): colour"}
+]
