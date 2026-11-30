@@ -25,6 +25,7 @@
     - [Comparison Operators](#comparison-operators)
     - [Logical Operators](#logical-operators)
   - [💻 Exercises - Day 3](#-exercises---day-3)
+  - [Added activity: discount calculation](#added-activity-discount-calculation)
 
 # 📘 Day 3
 
@@ -312,6 +313,10 @@ You have lived for 3153600000 seconds.
 4 1 4 16 64
 5 1 5 25 125
 ```
+
+## Added activity: discount calculation
+
+This added activity is separate from the original numbered exercises. With a `Decimal` amount of `100.00`, a `15%` discount returns `85.00`; a `0%` discount returns `100.00`. The allowed discount boundary is inclusive from `0%` through `100%`; values outside that range are rejected. See the [reference comparison lab](./applied-labs/r27-t033/README.md) for the expected-result table and currency rounding rule.
 
 🎉 CONGRATULATIONS ! 🎉
 
