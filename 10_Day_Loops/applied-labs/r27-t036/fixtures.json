@@ -1,0 +1,8 @@
+[
+  {"input": "aaabbc", "expected": [["a", 3], ["b", 2], ["c", 1]]},
+  {"input": "", "expected": []},
+  {"input": "aaa", "expected": [["a", 3]]},
+  {"input": "abc", "expected": [["a", 1], ["b", 1], ["c", 1]]},
+  {"input": "aabaa", "expected": [["a", 2], ["b", 1], ["a", 2]]},
+  {"input": "AAaa  !", "expected": [["A", 2], ["a", 2], [" ", 2], ["!", 1]]}
+]
