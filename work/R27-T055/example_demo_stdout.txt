@@ -1,0 +1,5 @@
+=== Applied Lab r27-t055: Temperature Conversion Module ===
+0.0°C -> 32.0°F (expected 32.0°F)
+100.0°C -> 212.0°F (expected 212.0°F)
+-40.0°C -> -40.0°F (expected -40.0°F)
+37.0°C -> 98.6°F (expected 98.6°F)

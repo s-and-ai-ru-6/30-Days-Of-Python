@@ -1,0 +1,42 @@
+# r27-t055: expected versus actual results (temperature conversion)
+
+contribution_focus: time + storage injection at the module boundary; repeatable local fixtures
+
+python3: Python 3.14.7
+
+git HEAD: 50c11a80a6e3924a7be58c89f409697e12cb4d70
+
+
+## case: 0°C -> °F
+celsius_input:    0.0
+expected_result:  32.0
+actual_result:    32.0
+match:            True
+
+## case: 100°C -> °F
+celsius_input:    100.0
+expected_result:  212.0
+actual_result:    212.0
+match:            True
+
+## case: -40°C -> °F
+celsius_input:    -40.0
+expected_result:  -40.0
+actual_result:    -40.0
+match:            True
+
+## case: 37°C -> °F
+celsius_input:    37.0
+expected_result:  98.6
+actual_result:    98.6
+match:            True
+
+## Module boundary (import prints nothing, never reads input)
+import_exit_code: 0
+import_boundary_ok: True
+
+## Determinism: two isolated runs agree
+run_a_exit_code: 0
+run_b_exit_code: 0
+run_a_stdout == run_b_stdout: True
+

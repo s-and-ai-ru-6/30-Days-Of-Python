@@ -1,0 +1,2 @@
+python3: Python 3.14.7
+git HEAD: 50c11a80a6e3924a7be58c89f409697e12cb4d70

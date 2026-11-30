@@ -300,6 +300,23 @@ print(rgb_color_gen())
 1. Call your function shuffle_list, it takes a list as a parameter and it returns a shuffled list
 1. Write a function which returns an array of seven random numbers in a range of 0-9. All the numbers must be unique.
 
+### 🧪 Applied Activity: Day 12 — Temperature Conversion Module (r27-t055)
+
+This is an **added activity, not an original numbered exercise**, and it does not define an exercise level.
+
+Split temperature conversion into an importable module and a CLI protected by an ``if __name__ == "__main__"`` guard.
+
+**Task (R27-T055):** implement `celsius_to_fahrenheit(celsius) -> float` where
+`0°C → 32°F` and `100°C → 212°F`. Importing the module prints nothing and never
+reads input; all I/O happens only inside the CLI main guard.
+
+| Input | Expected result |
+|-------|-----------------|
+| `0` °C | `32.0` °F |
+| `100` °C | `212.0` °F |
+
+See the full lab: [applied-labs/r27-t055/](applied-labs/r27-t055/)
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 11](../11_Day_Functions/11_functions.md) | [Day 13>>](../13_Day_List_comprehension/13_list_comprehension.md)
