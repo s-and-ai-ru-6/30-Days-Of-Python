@@ -305,3 +305,12 @@ print(fruits_and_veges)
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 16](../16_Day_Python_date_time/16_python_datetime.md) | [Day 18 >>](../18_Day_Regular_expressions/18_regular_expressions.md)
+
+### Added activity: keyword merging with an allowed-key set (R27-T046)
+*This is an added applied lab, not an original numbered exercise.*
+
+Merge `defaults={"limit": 10, "reverse": False}` with keyword overrides, rejecting unknown keys.
+- Input `limit=3` → `{"limit": 3, "reverse": False}`
+- Input `limt=3` → raises `UnknownOptionError`
+
+See [applied-labs/r27-t046](./applied-labs/r27-t046/README.md).

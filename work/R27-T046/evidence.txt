@@ -1,0 +1,16 @@
+# R27-T046 evidence
+Tool versions: Python 3.12.3
+Inputs: defaults={limit:10,reverse:False}; override limit=3; unknown key limt
+Expected: {limit:3,reverse:False}; limt -> UnknownOptionError
+Actual:
+{'limit': 3, 'reverse': False}
+rejected: 'limt'
+
+Command: python3 -m unittest discover -s 17_Day_Exception_handling/applied-labs/r27-t046 -p "test_*.py"
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+exit code: 0
+broken-version exit code: 1
