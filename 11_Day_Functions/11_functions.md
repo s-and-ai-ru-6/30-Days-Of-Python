@@ -415,6 +415,47 @@ print(do_something(square_number, 3)) # 27
 
 Now it is time to express your thoughts about the Author and 30DaysOfPython. You can leave your testimonial on this [link](https://testimonial-s3sw.onrender.com/)
 
+## 🧪 Applied Lab: Price Function Argument Contract & Refactoring (added activity)
+
+This applied lab is a **teaching-extension activity added to Day 11**. It is
+not part of the original numbered exercises and does not define an exercise
+level.
+
+It practices the Day 11 functions topic (defining functions, positional vs
+keyword-only arguments enforced with `*`, default arguments, and refactoring by
+extracting helper functions).
+
+Implementation: [applied-labs/r27-t054/example.py](./applied-labs/r27-t054/example.py)
+
+Inputs and expected results:
+
+| `quantity` | `unit_price` | `discount` | Expected Result | Behavior |
+|---|---|---|---|---|
+| `3` | `10` | `0.1` | `27` (or `27.0`) | Standard discounted purchase |
+| `0` | `10` | `0.1` | `0` (or `0.0`) | Zero quantity returns zero |
+| `5` | `20` | `0.0` | `100.0` | Default/zero discount (full price) |
+| `4` | `15` | `1.0` | `0.0` | 100% discount |
+| `-1` | `10` | `0.1` | Raises `ValueError` | Negative quantity rejected |
+| `2` | `-5` | `0.1` | Raises `ValueError` | Negative unit price rejected |
+| `2` | `10` | `1.5` | Raises `ValueError` | Discount > 1.0 rejected |
+| `3` (pos) | `10` (pos) | `0.1` (pos) | Raises `TypeError` | Keyword-only enforcement via `*` |
+
+Contract: The function `price(quantity, *, unit_price, discount=0.0)` calculates
+the total price for a given quantity with keyword-only unit price and discount.
+Invalid inputs (negative quantity, negative unit price, or discount outside
+`[0.0, 1.0]`) raise `ValueError`. Calling with positional arguments for `unit_price`
+or `discount` raises `TypeError`.
+
+Contribution focus: Refactoring — starting from a working monolithic calculation
+and extracting clearly named helper responsibilities (`validate_pricing_inputs` and
+`calculate_discounted_subtotal`) without changing the public contract.
+
+Run the checks:
+
+```sh
+python3 -m unittest discover -s 11_Day_Functions/applied-labs/r27-t054 -p "test_*.py"
+```
+
 ## 💻 Exercises: Day 11
 
 ### Exercises: Level 1
