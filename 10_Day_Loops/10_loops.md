@@ -28,6 +28,7 @@
     - [Nested For Loop](#nested-for-loop)
     - [For Else](#for-else)
     - [Pass](#pass)
+  - [Added activity: run-length encoding input-scale lab](#added-activity-run-length-encoding-input-scale-lab)
   - [💻 Exercises: Day 10](#-exercises-day-10)
     - [Exercises: Level 1](#exercises-level-1)
     - [Exercises: Level 2](#exercises-level-2)
@@ -385,6 +386,12 @@ for number in range(6):
 ```
 
 🌕 You established a big milestone, you are unstoppable. Keep going! You have just completed day 10 challenges and you are 10 steps a head in to your way to greatness. Now do some exercises for your brain and muscles.
+
+## Added activity: run-length encoding input-scale lab
+
+Run-length encoding stores each consecutive run as a symbol and its count. For example, `"aaabbc"` becomes `[('a', 3), ('b', 2), ('c', 1)]`; `""` becomes `[]`, and `"aaa"` becomes `[('a', 3)]`.
+
+Try the [input-scale experiment](applied-labs/r27-t028/README.md). It checks inputs of 12, 120, and 1,200 symbols and reports how many symbols the loop visits. This is an added activity, separate from the numbered Day 10 exercises.
 
 ## 💻 Exercises: Day 10
 
