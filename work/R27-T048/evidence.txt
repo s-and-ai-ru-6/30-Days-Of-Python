@@ -1,0 +1,16 @@
+# R27-T048 evidence
+Tool versions: Python 3.12.3
+Inputs: ['3','bad','-2']; demo also feeds ['bad'] first
+Expected: values [3,-2], one error at index 1; ['bad'] -> [] and error at 0; TypeError not swallowed
+Actual:
+bad      : ['bad'] -> values=[] errors=[(0, 'bad')]
+recovered: ['3', 'bad', '-2'] -> values=[3, -2] errors=[(1, 'bad')]
+
+Command: python3 -m unittest discover -s 15_Day_Python_type_errors/applied-labs/r27-t048 -p "test_*.py"
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.014s
+
+OK
+exit code: 0
+broken-version (bare except) exit code: 1

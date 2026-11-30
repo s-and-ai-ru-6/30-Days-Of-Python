@@ -359,3 +359,12 @@ If you are good at reading the error types, then you will be able to fix your bu
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 14](../14_Day_Higher_order_functions/14_higher_order_functions.md) | [Day 16 >>](../16_Day_Python_date_time/16_python_datetime.md)
+
+### Added activity: specific error recovery when parsing integers (R27-T048)
+*This is an added applied lab, not an original numbered exercise.*
+
+Parse integers from records, returning the valid values plus indexed errors, without a bare `except`.
+- Input `["3", "bad", "-2"]` → values `[3, -2]` and one error at index 1
+- A first input of `["bad"]` gives an empty result and an error, and the next valid input recovers in the same run
+
+See [applied-labs/r27-t048](./applied-labs/r27-t048/README.md).
