@@ -337,6 +337,10 @@ print(values)     # dict_values(['value1', 'value2', 'value3', 'value4'])
 10. Delete one of the items in the dictionary
 11. Delete one of the dictionaries
 
+### ➕ Added activity (not an original exercise): applied lab R27-T034
+
+[Inventory mapping](./applied-labs/r27-t034/README.md) applies signed stock changes to a dictionary and rejects any change that would make a count negative. Inputs and expected results: `{'tea': 3}` plus `{'tea': -2, 'coffee': 4}` → `{'tea': 1, 'coffee': 4}`; `{'tea': 3}` plus `{'tea': -4}` → `ValueError`, with the original left unchanged. Run the tests with `python3 -m unittest discover -s 08_Day_Dictionaries/applied-labs/r27-t034 -p "test_*.py"`.
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 7 ](../07_Day_Sets/07_sets.md) | [Day 9 >>](../09_Day_Conditionals/09_conditionals.md)
