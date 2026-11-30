@@ -1,0 +1,65 @@
+# r27-t050: expected versus actual results & contribution focus
+
+decisive_condition: if new_qty < 0:
+one_line_mutant:    if False:  # mutant: bypasses negative-stock check
+
+## case: Prompt example: valid update with positive and negative changes
+initial_stock:    {'tea': 3}
+changes:          {'tea': -2, 'coffee': 4}
+expected_result:  {'tea': 1, 'coffee': 4}
+should_raise:     False
+actually_raised:  False ()
+final_stock:      {'tea': 1, 'coffee': 4}
+case_passed:      True
+
+## case: Prompt example: change resulting in negative stock is rejected
+initial_stock:    {'tea': 3}
+changes:          {'tea': -4}
+expected_result:  {'tea': 3}
+should_raise:     True
+actually_raised:  True (Stock for 'tea' cannot be negative: resulting stock would be -1)
+final_stock:      {'tea': 3}
+case_passed:      True
+
+## case: Zero stock boundary: reducing stock to exactly zero is allowed
+initial_stock:    {'tea': 3}
+changes:          {'tea': -3}
+expected_result:  {'tea': 0}
+should_raise:     False
+actually_raised:  False ()
+final_stock:      {'tea': 0}
+case_passed:      True
+
+## case: Atomic multi-item rejection: partial validity rolls back completely
+initial_stock:    {'tea': 5, 'coffee': 2}
+changes:          {'tea': -2, 'coffee': -5}
+expected_result:  {'tea': 5, 'coffee': 2}
+should_raise:     True
+actually_raised:  True (Stock for 'coffee' cannot be negative: resulting stock would be -3)
+final_stock:      {'tea': 5, 'coffee': 2}
+case_passed:      True
+
+## case: New item with positive initial stock
+initial_stock:    {}
+changes:          {'sugar': 10}
+expected_result:  {'sugar': 10}
+should_raise:     False
+actually_raised:  False ()
+final_stock:      {'sugar': 10}
+case_passed:      True
+
+## case: New item with negative stock attempt
+initial_stock:    {}
+changes:          {'sugar': -1}
+expected_result:  {}
+should_raise:     True
+actually_raised:  True (Stock for 'sugar' cannot be negative: resulting stock would be -1)
+final_stock:      {}
+case_passed:      True
+
+## Contribution focus: decisive condition mutant verification
+correct_raised_value_error: True (expected: True)
+mutant_raised_value_error:  False (expected: False)
+mutant_stock_after:         {'tea': -1} (negative stock accepted)
+mutant_check_passed:        True
+

@@ -323,6 +323,42 @@ print(values)     # dict_values(['value1', 'value2', 'value3', 'value4'])
 
 🌕 You are astonishing. Now, you are super charged with the power of dictionaries. You have just completed day 8 challenges and you are 8 steps a head in to your way to greatness. Now do some exercises for your brain and  muscles.
 
+## 🧪 Applied Lab: Signed Stock Changes (added activity)
+
+This applied lab is a **teaching-extension activity added to Day 8**. It is
+not part of the original numbered exercises and does not define an exercise
+level.
+
+It practices the Day 8 dictionaries topic (dictionary mutation, `dict.get()`,
+`dict.items()`, `dict.clear()`, and `dict.update()`).
+
+Implementation: [applied-labs/r27-t050/example.py](./applied-labs/r27-t050/example.py)
+
+Inputs and expected results:
+
+| Initial Stock | Changes | Expected Result | Behavior |
+|---|---|---|---|
+| `{'tea': 3}` | `{'tea': -2, 'coffee': 4}` | `{'tea': 1, 'coffee': 4}` | Applied successfully |
+| `{'tea': 3}` | `{'tea': -4}` | `{'tea': 3}` (unchanged) | Raises `ValueError`, original unchanged |
+| `{'tea': 3}` | `{'tea': -3}` | `{'tea': 0}` | Boundary: zero stock is allowed |
+| `{'tea': 3, 'coffee': 5}` | `{'tea': -1, 'coffee': -10}` | `{'tea': 3, 'coffee': 5}` (unchanged) | Atomic: partial failure rolls back |
+
+Contract: The function `apply_stock_changes(stock, changes)` applies signed
+stock changes to a dictionary and rejects any change that would make any stock
+negative. If valid, the changes are applied in-place and the updated dictionary
+is returned. If any change would make stock negative, `ValueError` is raised and
+the original dictionary remains completely unchanged.
+
+Contribution focus: A temporary one-line mutant of the decisive condition
+(`if new_qty < 0:` mutated to `if False:`) and a focused test that passes on
+the correct example and fails on that mutant.
+
+Run the checks:
+
+```sh
+python3 -m unittest discover -s 08_Day_Dictionaries/applied-labs/r27-t050 -p "test_*.py"
+```
+
 ## 💻 Exercises: Day 8
 
 1. Create  an empty dictionary called dog
