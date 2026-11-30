@@ -1,0 +1,10 @@
+{
+  "initial": {"tea": 3},
+  "steps": [
+    {"changes": {"tea": -2, "coffee": 4}, "expected": {"tea": 1, "coffee": 4}},
+    {"changes": {"tea": -4}, "error": "stock would go negative: tea"},
+    {"changes": {"coffee": -4, "milk": 2}, "expected": {"tea": 1, "coffee": 0, "milk": 2}},
+    {"changes": {"tea": -1, "milk": -3}, "error": "stock would go negative: milk"},
+    {"changes": {}, "expected": {"tea": 1, "coffee": 0, "milk": 2}}
+  ]
+}
